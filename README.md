@@ -3,21 +3,20 @@
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Minimum Obsidian version](https://img.shields.io/badge/obsidian-%E2%89%A51.10.0-8b6cef)
 
-An [Obsidian](https://obsidian.md) plugin that helps writers set **goals** and see **detailed statistics** for those goals and for the story as a
-whole. It is part of the **Scribe of Lagash**
-series, a set of independent, focused tools for planning and writing stories
-in Obsidian.
+Build a daily writing habit in [Obsidian](https://obsidian.md) and watch your story grow.
 
-<img src="docs/images/goals-and-stats-tab.png" alt="Goals and Stats tab">
+<img src="docs/images/goals-stats-demo.gif" alt="Reaching the daily writing goal, then viewing the story stats">
 
-## Thank you
+- **Set a daily goal** and fill the ring as you write, with confetti when you reach it
+- **Only new writing counts**: cutting old scenes never lowers today's total
+- **Give each chapter or scene a target length** and see how close you are
+- **See your story in numbers**: words, read time, sentences and pages
 
-If this plugin helps your writing, you can support its development
-[buying me a coffee on Ko-fi](https://ko-fi.com/O3J528W3FZ)
+Part of the [Scribe of Lagash](https://aescanes.github.io/scribe-of-lagash-website/) series for writers, along with [Visualization](https://community.obsidian.md/plugins/scribe-of-lagash-visualization) and [Focus](https://community.obsidian.md/plugins/scribe-of-lagash-focus). Use one, or all three together.
 
-<div align="left">
+## Try it first
 
-[![Buy me a coffee](assets/images/buy-me-a-coffee.png)](https://ko-fi.com/O3J528W3FZ)
+**Want to try it first?** Download the [demo vault](https://github.com/aescanes/scribe-of-lagash-demo-vault/releases/latest/download/scribe-of-lagash-demo-vault.zip): *Alice in Wonderland*, already set up with all three Scribe of Lagash plugins. Unzip it and choose **Open folder as vault** in Obsidian.
 
 ## Installation
 
@@ -28,29 +27,6 @@ You can install it from the
 or download `main.js`, `manifest.json`, and `styles.css` from the
 [latest release](https://github.com/aescanes/scribe-of-lagash-goals-stats/releases/latest)
 and copy them into `<vault>/.obsidian/plugins/scribe-of-lagash-goals-stats/`.
-
-## Scribe of Lagash Plugins
-
-**Scribe of Lagash** is a series of independent, single-concern Obsidian
-plugins for planning and writing stories:
-
-- **[Scribe of Lagash - Visualization](https://community.obsidian.md/plugins/scribe-of-lagash-visualization)** ([github repository](https://github.com/aescanes/scribe-of-lagash-visualization)) —
-  helps writers visualize their chapters and scenes.
-- **[Scribe of Lagash - Goals and Stats](https://community.obsidian.md/plugins/scribe-of-lagash-goals-stats)** ([github repository](https://github.com/aescanes/scribe-of-lagash-goals-stats)) —
-  helps writers set goals and see detailed statistics for their story.
-- **[Scribe of Lagash - Focus](https://community.obsidian.md/plugins/scribe-of-lagash-focus)** ([github repository](https://github.com/aescanes/scribe-of-lagash-focus)) —
-  helps writers focus on their work and remove distractions.
-
-Each plugin works fine on its own, and none requires another, but they are
-designed to complement each other and work best together.
-
-Learn more about the series on the
-[Scribe of Lagash website](https://aescanes.github.io/scribe-of-lagash-website/).
-
-### About the name
-
-"Scribe" is the writer at the center of every plugin in the series, and
-"Lagash" nods to _Nippur de Lagash_, the classic Argentine comic.
 
 ## Features
 
@@ -196,9 +172,32 @@ So the number always answers "how many new words are sitting in my story
 right now," not "how many keys did I press today" — a big cleanup of old
 material can never accidentally erase a day's progress.
 
+## Scribe of Lagash Plugins
+
+**Scribe of Lagash** is a series of independent, single-concern Obsidian
+plugins for planning and writing stories:
+
+- **[Scribe of Lagash - Visualization](https://community.obsidian.md/plugins/scribe-of-lagash-visualization)** ([github repository](https://github.com/aescanes/scribe-of-lagash-visualization)) —
+  helps writers visualize their chapters and scenes.
+- **[Scribe of Lagash - Goals and Stats](https://community.obsidian.md/plugins/scribe-of-lagash-goals-stats)** ([github repository](https://github.com/aescanes/scribe-of-lagash-goals-stats)) —
+  helps writers set goals and see detailed statistics for their story.
+- **[Scribe of Lagash - Focus](https://community.obsidian.md/plugins/scribe-of-lagash-focus)** ([github repository](https://github.com/aescanes/scribe-of-lagash-focus)) —
+  helps writers focus on their work and remove distractions.
+
+Each plugin works fine on its own, and none requires another, but they are
+designed to complement each other and work best together.
+
+Learn more about the series on the
+[Scribe of Lagash website](https://aescanes.github.io/scribe-of-lagash-website/).
+
+### About the name
+
+"Scribe" is the writer at the center of every plugin in the series, and
+"Lagash" nods to _Nippur de Lagash_, the classic Argentine comic.
+
 ## Planned next
 
-- **Goal targets** — total word/character count, per note and per story.
+- **Story target** — a total word/character goal for the whole story.
 - **Goal stats** — writing streaks and how each day compares to the target pace.
 - **Status manual input** - allow add manually old stats.
 - **Status import** - import from other plugins stats.
@@ -208,6 +207,13 @@ material can never accidentally erase a day's progress.
 
 See [`docs/feature-plans/`](docs/feature-plans/) for the detailed plan of each
 feature (one file per feature).
+
+## Support
+
+If this plugin helps your writing, you can support its development by
+[buying me a coffee on Ko-fi](https://ko-fi.com/O3J528W3FZ).
+
+[![Buy me a coffee](https://raw.githubusercontent.com/aescanes/scribe-of-lagash-goals-stats/main/assets/images/buy-me-a-coffee.png)](https://ko-fi.com/O3J528W3FZ)
 
 ## Development
 

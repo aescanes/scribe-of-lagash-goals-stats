@@ -5,6 +5,23 @@ is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+- README: a demo GIF at the top, in place of the first screenshot.
+- README: a "Try it first" section with a link to download the demo vault, *Alice
+  in Wonderland*, set up with all three Scribe of Lagash plugins.
+
+### Changed
+- README: reorganized so the demo, the main features and the installation steps
+  come first. The intro is shorter, a feature list follows the demo, and the
+  series, "Planned next" and support sections now come after the documentation.
+- README: "Thank you" is now called "Support", and its Ko-fi image uses an
+  absolute URL so it also shows outside GitHub.
+- README: "Planned next" lists a target for the whole story only, since targets
+  per note already exist.
+
+### Fixed
+- README: removed an unclosed `<div>` around the Ko-fi button.
+
 ## [1.1.0](https://github.com/aescanes/scribe-of-lagash-goals-stats/releases/tag/1.1.0) - 2026-11-08
 
 ### Added
